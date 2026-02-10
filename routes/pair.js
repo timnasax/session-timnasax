@@ -187,7 +187,7 @@ Recovered: ${recovered}`.trim();
         if (cmd === 'alive' || cmd === 'status' || lower === 'alive') return reply(jid, msg, 'I am online ✅\nMini-bot mode is active.');
         if (cmd === 'help' || cmd === 'menu' || lower === 'help') {
             return reply(jid, msg,
-`*Buddy Session MiniBot*
+`*TimnasaTech Session MiniBot*
 
 • .ping             – test response
 • .alive            – bot status
@@ -199,7 +199,7 @@ Recovered: ${recovered}`.trim();
 • .antidelete on/off – recover deleted messages
 • .help             – this menu
 
-> Powered by XTR Developers`
+> Powered by Timnasax Developers`
             );
         }
         if (cmd === 'id') return reply(jid, msg, `Your JID: ${jid}`);
@@ -380,28 +380,28 @@ router.get('/', async (req, res) => {
                         const targetJid = selfJid; // send to 'message to self' chat
                         Sess = await sendButtons(Gifted, targetJid, {
             title: '',
-            text: 'Buddy~' + b64data,
-            footer: `> *Created by the XTR Developers*`,
+            text: 'TimnasaTech~' + b64data,
+            footer: `> *Created by the TMD timoth Developers*`,
             buttons: [
                 { 
                     name: 'cta_copy', 
                     buttonParamsJson: JSON.stringify({ 
                         display_text: 'Copy Session', 
-                        copy_code: 'Buddy~' + b64data 
+                        copy_code: 'TimnasaTech~' + b64data 
                     }) 
                 },
                 {
                     name: 'cta_url',
                     buttonParamsJson: JSON.stringify({
                         display_text: 'Visit Bot Repo',
-                        url: 'https://github.com/carl24tech/Buddy-XTR'
+                        url: 'https://github.com/timnasax/TIMNASA-XMD'
                     })
                 },
                 {
                     name: 'cta_url',
                     buttonParamsJson: JSON.stringify({
                         display_text: 'Join WaChannel',
-                        url: 'https://whatsapp.com/channel/00293hlgX5kg7G0nFggl0Y'
+                        url: 'https://whatsapp.com/channel/0029Vb6uo9yJ3juwi9GYgS47'
                     })
                 }
             ]
