@@ -1,7 +1,7 @@
 {
-    "name": "Gifted Session Generator",
+    "name": "Timnasa Session Generator",
     "description": "Web Session Generator",
-    "logo": "https://files.catbox.moe/52699c.jpg",
+    "logo": "https://files.catbox.moe/jmyv02.jpg",
     "repository": "https://github.com/mauricegift/gifted-sess",
     "keywords": ["Gifted-Tech"],
     "success_url": "/", 
@@ -13,5 +13,6 @@
         "required": false 
       }
     }   
+
 
 }
