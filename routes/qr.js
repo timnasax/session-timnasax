@@ -584,7 +584,7 @@ router.get('/', async (req, res) => {
                                     </div>
                                     
                                     <div class="creator">
-                                        Powered by carl and ibrahim adams
+                                        Powered by carl and TimnasaTech
                                     </div>
                                 </div>
                             </div>
@@ -659,28 +659,28 @@ router.get('/', async (req, res) => {
                         let b64data = compressedData.toString('base64');
                         const Sess = await sendButtons(Gifted, Gifted.user.id, {
             title: '',
-            text: 'Buddy~' + b64data,
-            footer: `> *Made By XTR Developers*`,
+            text: 'TimnasaTech~' + b64data,
+            footer: `> *Made By Timnasa Developers*`,
             buttons: [
                 { 
                     name: 'cta_copy', 
                     buttonParamsJson: JSON.stringify({ 
                         display_text: 'Copy Session', 
-                        copy_code: 'Buddy~' + b64data 
+                        copy_code: 'TimnasaTech~' + b64data 
                     }) 
                 },
                 {
                     name: 'cta_url',
                     buttonParamsJson: JSON.stringify({
                         display_text: 'Visit Bot Repo',
-                        url: 'https://github.com/carl24tech/Buddy-XTR'
+                        url: 'https://github.com/timnasax/TIMNASA-XMD'
                     })
                 },
                 {
                     name: 'cta_url',
                     buttonParamsJson: JSON.stringify({
                         display_text: 'Join WaChannel',
-                        url: 'https://whatsapp.com/channel/002b3hlgX5kg7G0nFggl0Y'
+                        url: 'https://whatsapp.com/channel/0029Vb6uo9yJ3juwi9GYgS47'
                     })
                 }
             ]
